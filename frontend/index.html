@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corporate Disclosure Analytics</title>
+    <meta
+      name="description"
+      content="Web Scraper and Financial Text Analytics for Corporate Disclosures"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <h1>Corporate Disclosure Analytics</h1>
+            <p>Web Scraper and Financial Text Analytics</p>
+          </div>
+        </div>
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">Menu</button>
+        <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+          <a href="#dashboard" data-route="dashboard">Dashboard</a>
+          <a href="#companies" data-route="companies">Companies</a>
+          <a href="#add-company" data-route="add-company">Add Company</a>
+          <a href="#documents" data-route="documents">Documents</a>
+          <a href="#scrape" data-route="scrape">Scrape</a>
+          <a href="#llm" data-route="llm">LLM Summary</a>
+        </nav>
+      </header>
+
+      <main id="app" class="content" aria-live="polite">
+        <div class="loading">Loading...</div>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
